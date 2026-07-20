@@ -269,20 +269,26 @@ html[data-theme="sunset"] body::before {
 }
 
 @media (max-width: 640px) {
-  .site-title {
-    order: 1;
+  .nav-bar {
+    flex-direction: column;
+    align-items: center;
+    row-gap: 1rem;
   }
 
-  .swatch-picker {
-    order: 2;
+  .site-title {
+    order: initial;
   }
 
   .nav-links {
-    order: 3;
-    flex-basis: 100%;
+    order: initial;
+    flex-basis: auto;
     justify-content: center;
-    gap: 1.25rem;
     flex-wrap: wrap;
+    gap: 1.1rem;
+  }
+
+  .swatch-picker {
+    order: initial;
   }
 
   .nav-links a {
