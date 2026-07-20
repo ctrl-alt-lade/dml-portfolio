@@ -551,6 +551,10 @@ html[data-theme="sunset"] body::before {
   margin: 0 0 1.75rem;
 }
 
+.about-copy .button {
+  margin-bottom: 2rem;
+}
+
 .avatar-placeholder {
   width: 84px;
   height: 84px;
