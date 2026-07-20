@@ -191,8 +191,10 @@ html[data-theme="sunset"] body::before {
 
 .nav-bar {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  row-gap: 0.85rem;
   padding-block: 0.5rem;
   border-bottom: 0.5px solid var(--border);
 }
@@ -264,6 +266,39 @@ html[data-theme="sunset"] body::before {
 
 .swatch[data-theme="sunset"] {
   background: linear-gradient(135deg, #0A0A0C 0%, #0A0A0C 50%, #B8B8C2 50%, #E8E8EF 100%);
+}
+
+@media (max-width: 640px) {
+  .site-title {
+    order: 1;
+  }
+
+  .swatch-picker {
+    order: 2;
+  }
+
+  .nav-links {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .project-card::before,
+  .service-card::before {
+    font-size: 32px;
+    top: 0.5rem;
+    right: 1rem;
+  }
+
+  .card {
+    padding: 1.85rem 1.35rem;
+  }
 }
 
 /* ─────────── SECTION LABEL / EYEBROW ─────────── */
